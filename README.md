@@ -9,19 +9,19 @@ This repository contains the Elasticsearch 6.x persistence module from Conductor
 ## Why was it archived?
 
 Elasticsearch 6.x is no longer supported by Elastic and has known security vulnerabilities. Users should migrate to:
-- **Elasticsearch 7.x** - Use `es7-persistence` module in main Conductor repo
+- **Elasticsearch 8.x** - Use the `es8-persistence` module in the main Conductor repo (the default)
 - **OpenSearch 2.x/3.x** - Use `os-persistence-v2` or `os-persistence-v3` modules
 
 ## Migration
 
 If you are still using Elasticsearch 6.x with Conductor, you should:
 
-1. **Upgrade to Elasticsearch 7.x** (recommended)
+1. **Upgrade to Elasticsearch 8.x** (recommended)
    ```properties
-   conductor.indexing.type=elasticsearch
-   conductor.elasticsearch.version=7
+   conductor.indexing.type=elasticsearch8
    conductor.elasticsearch.url=http://localhost:9200
    ```
+   Don't stop at 7.x: Elasticsearch 7 was removed from Conductor in 4.0.0 (see [conductor-es7-persistence](https://github.com/conductor-oss/conductor-es7-persistence)).
 
 2. **Migrate to OpenSearch 2.x or 3.x** (recommended alternative)
    ```properties
@@ -69,7 +69,8 @@ To use this code:
 ## Related
 
 - Main Repository: https://github.com/conductor-oss/conductor
-- Elasticsearch 7.x Module: https://github.com/conductor-oss/conductor/tree/main/es7-persistence
+- Elasticsearch 8.x Module: https://github.com/conductor-oss/conductor/tree/main/es8-persistence
+- Legacy Elasticsearch 7.x Module: https://github.com/conductor-oss/conductor-es7-persistence
 - OpenSearch Modules: https://github.com/conductor-oss/conductor/tree/main/os-persistence-v2
 
 ## License
